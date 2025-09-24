@@ -1,0 +1,2 @@
+Writing via fd1
+Writing via fd2

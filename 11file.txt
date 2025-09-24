@@ -1,0 +1,6 @@
+from filediscriptor1
+from filediscriptor2
+from filediscriptor1
+from filediscriptor2 using dup2
+from filediscriptor1
+from filediscriptor2 using FCNTL
